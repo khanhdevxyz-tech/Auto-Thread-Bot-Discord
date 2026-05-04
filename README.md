@@ -8,5 +8,5 @@
 - **CREDIT:**<br>
 - *Về chúng tôi :*
 - *Được viết bằng : `Python`*<br>
-- *Viết bởi : Reim Developer*<br>
-- *Máy chủ Discord :* **https://discord.gg/A6sa9hARWA**
+- *Viết bởi : Khanh Developer*<br>
+- *Máy chủ Discord :* **https://discord.gg/ASA9vsPe**
